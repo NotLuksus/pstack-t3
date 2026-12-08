@@ -61,5 +61,8 @@ matching fails validation instead of letting upstream's model defaults through.
   port this fork starts from; and its
   [upstream-sync proposal](https://github.com/uzairansaruzi/p3-stack/pull/11) by slauzinho, whose
   exclusions and validation rules this sync reuses.
+- `skills/pr` is [mattpocock/skills](https://github.com/mattpocock/skills)' `pr` skill by Matt
+  Pocock (MIT, notice in [skills/pr/LICENSE](skills/pr/LICENSE)), owned here and changed to put
+  Evidence and `Owned paths:` first. Upstream pstack syncs don't touch it.
 
 MIT, see [LICENSE](LICENSE).
